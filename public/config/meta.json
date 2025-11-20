@@ -1,0 +1,24 @@
+{
+  "title": "Veltrona - Innovation, design et developpement",
+  "description": "Nous concevons des plugins, sites, bots et visuels pour des marques et communautés",
+  "keywords": "Veltrona, studio, design, developpement, plugins, bots, sites, visuels",
+  "author": "Veltrona",
+  "robots": "index, follow",
+  "themeColor": "#8c82fc",
+  "referrer": "strict-origin-when-cross-origin",
+  "og": {
+    "locale": "fr_FR",
+    "type": "website",
+    "title": "Veltrona - Innovation, design et developpement",
+    "description": "Nous concevons des plugins, sites, bots et visuels pour des marques et communautés",
+    "siteName": "Veltrona",
+    "image": "https://pbs.twimg.com/profile_banners/1933869880043769856/1758381473/1500x500"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Veltrona - Innovation, design et developpement",
+    "description": "Nous concevons des plugins, sites, bots et visuels pour des marques et communautés",
+    "image": "https://pbs.twimg.com/profile_banners/1933869880043769856/1758381473/1500x500"
+  }
+}
+

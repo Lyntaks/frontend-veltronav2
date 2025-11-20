@@ -1,0 +1,178 @@
+{
+  "settings": {
+    "main": {
+      "links": {
+        "github": "https://github.com/veltrona",
+        "discord": "https://dsc.gg/veltrona"
+      },
+      "maintenance": false,
+      "notice": {
+        "version": "v1",
+        "message": "Nouvelle identité, nouvelles créations. Découvrez nos dernières réalisations.",
+        "iconLight": "star",
+        "iconDark": "star"
+      }
+    }
+  },
+  "team": {
+    "m1": {
+      "id": "m1",
+      "name": "Kistorix",
+      "role": "Ni parfait ni classique, juste quelqu’un qui avance, explore et laisse sa trace",
+      "roleType": "fondateur",
+      "admin": true,
+      "avatar": "https://pbs.twimg.com/profile_images/1971971955948482561/ucg_ZUGu_400x400.jpg",
+      "tags": ["créatif", "conception"]
+    },
+    "m2": {
+      "id": "m2",
+      "name": "Camille Dupont",
+      "role": "UI/UX Designer",
+      "roleType": "designer",
+      "moderator": true,
+      "avatar": "",
+      "tags": ["design system", "accessibilité"]
+    },
+    "m3": {
+      "id": "m3",
+      "name": "Noah Leroy",
+      "role": "Développeur Front‑end",
+      "roleType": "developpeur",
+      "avatar": "",
+      "tags": ["react", "performance"]
+    },
+    "m4": {
+      "id": "m4",
+      "name": "Lina Moreau",
+      "role": "Content & Docs",
+      "roleType": "contenu",
+      "avatar": "",
+      "tags": ["docs", "SEO"]
+    },
+    "m5": {
+      "id": "m5",
+      "name": "Ilan Robert",
+      "role": "DevOps",
+      "roleType": "devops",
+      "avatar": "",
+      "tags": ["CI/CD", "cloud"]
+    },
+    "m6": {
+      "id": "m6",
+      "name": "Zoé Garnier",
+      "role": "Qualité (QA)",
+      "roleType": "qa",
+      "avatar": "",
+      "tags": ["tests", "stabilité"]
+    },
+    "m7": {
+      "id": "m7",
+      "name": "Maya Bernard",
+      "role": "Gestion de projet",
+      "roleType": "gestion",
+      "avatar": "",
+      "tags": ["roadmap", "organisation"]
+    },
+    "m8": {
+      "id": "m8",
+      "name": "Omar Lefèvre",
+      "role": "Finance & Ops",
+      "roleType": "finance",
+      "avatar": "",
+      "tags": ["budget", "gestion"]
+    },
+    "m9": {
+      "id": "m9",
+      "name": "Yanis Colin",
+      "role": "Support & Communauté",
+      "roleType": "support",
+      "avatar": "",
+      "tags": ["discord", "modération"]
+    },
+    "m10": {
+      "id": "m10",
+      "name": "Nina Marchand",
+      "role": "Marketing",
+      "roleType": "marketing",
+      "avatar": "",
+      "tags": ["stratégie", "contenu"]
+    }
+  },
+  "partners": {
+    "partner-1": { "id": "partner-1", "name": "Hostlabs", "url": "https://hostlabs.fr", "logo": "https://hostlabs.fr/img/logo.png" },
+    "partner-2": { "id": "partner-2", "name": "GitHub", "url": "https://github.com", "logo": "/vite.svg" },
+    "partner-3": { "id": "partner-3", "name": "Vercel", "url": "https://vercel.com", "logo": "/vite.svg" },
+    "partner-4": { "id": "partner-4", "name": "Netlify", "url": "https://netlify.com", "logo": "/vite.svg" },
+    "partner-5": { "id": "partner-5", "name": "Tailwind", "url": "https://tailwindcss.com", "logo": "/vite.svg" },
+    "partner-6": { "id": "partner-6", "name": "React", "url": "https://react.dev", "logo": "/vite.svg" }
+  },
+  "projects": {
+    "site-react": {
+      "id": "site-react",
+      "title": "Site Veltrona (React)",
+      "description": "Site vitrine moderne en React + Vite, déploiement edge, accessibilité et SEO soignés.",
+      "url": "#",
+      "year": 2025,
+      "status": "en ligne",
+      "tags": ["site vitrine", "SEO", "accessibilité"],
+      "tech": ["react", "typescript", "vite", "tailwind", "vercel"]
+    },
+    "design-system": {
+      "id": "design-system",
+      "title": "Design System",
+      "description": "Composants réutilisables, thèmes light/dark, tokens, docs.",
+      "url": "#",
+      "year": 2025,
+      "status": "en cours",
+      "tags": ["UI", "composants", "design tokens"],
+      "tech": ["react", "typescript", "tailwind"]
+    },
+    "tools": {
+      "id": "tools",
+      "title": "Outils Open‑source",
+      "description": "Scripts et utilitaires CLI pour pipeline front.",
+      "url": "#",
+      "year": 2024,
+      "status": "en ligne",
+      "tags": ["devtools", "automation"],
+      "tech": ["node", "typescript"]
+    },
+    "starter": {
+      "id": "starter",
+      "title": "Starter React Pro",
+      "description": "Starter opinionated: TS, routing, theming, tests, CI/CD.",
+      "url": "#",
+      "year": 2024,
+      "status": "en ligne",
+      "tags": ["starter", "CI/CD"],
+      "tech": ["react", "typescript", "vite", "tailwind", "vercel"]
+    },
+    "landing": {
+      "id": "landing",
+      "title": "Landing Pages",
+      "description": "Templates optimisés pour conversion, AMP‑like speed.",
+      "url": "#",
+      "year": 2023,
+      "status": "archivé",
+      "tags": ["landing", "performance"],
+      "tech": ["react", "vite", "tailwind", "netlify"]
+    },
+    "docs": {
+      "id": "docs",
+      "title": "Docs & Guides",
+      "description": "Documentation technique, guides et cookbooks front‑end.",
+      "url": "#",
+      "year": 2025,
+      "status": "en cours",
+      "tags": ["documentation"],
+      "tech": ["react", "typescript"]
+    }
+  },
+  "trust": {
+    "t1": { "id": "t1", "name": "ACME", "logo": "/images/trust-acme.svg" },
+    "t2": { "id": "t2", "name": "Globex", "logo": "/images/trust-globex.svg" },
+    "t3": { "id": "t3", "name": "Umbrella", "logo": "/images/trust-umbrella.svg" }
+  },
+  "bans": {}
+}
+
